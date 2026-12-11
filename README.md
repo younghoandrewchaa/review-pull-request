@@ -4,17 +4,19 @@ An agent skill for reviewing GitHub pull requests for bugs, project conventions,
 
 ## Install
 
-Requires Git and an authenticated [GitHub CLI](https://cli.github.com/).
+Requires Node.js and npm to run the installer. Using the skill requires Git and an authenticated [GitHub CLI](https://cli.github.com/).
 
-Clone this repository using its URL, then link it into your agent’s skills directory:
+Install globally to make the skill available across projects, then select your agents when prompted:
 
 ```sh
-git clone <repository-url> review-pull-request
-mkdir -p ~/.agents/skills
-ln -s "$PWD/review-pull-request" ~/.agents/skills/review-pull-request
+npx skills add younghoandrewchaa/review-pull-request -g
 ```
 
-For Claude Code, use `~/.claude/skills` as the target directory instead.
+To explicitly install for both Claude Code and Codex:
+
+```sh
+npx skills add younghoandrewchaa/review-pull-request -g -a claude-code -a codex
+```
 
 ## Use
 
