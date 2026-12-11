@@ -18,6 +18,22 @@ To explicitly install for both Claude Code and Codex:
 npx skills add younghoandrewchaa/review-pull-request -g -a claude-code -a codex
 ```
 
+## Update
+
+Check periodically for available skill updates:
+
+```sh
+npx skills check
+```
+
+Update this globally installed skill:
+
+```sh
+npx skills update review-pull-request -g
+```
+
+To update all globally installed skills, run `npx skills update -g`.
+
 ## Use
 
 Ask your agent to use `review-pull-request` with a PR number or GitHub URL and an optional intensity:
