@@ -1,4 +1,4 @@
-# review-pull-request
+# Review Pull Request
 
 An agent skill for reviewing GitHub pull requests for bugs, project conventions, regressions, and unnecessary complexity. Reviews stay local: the skill does not post comments or approvals to GitHub.
 
